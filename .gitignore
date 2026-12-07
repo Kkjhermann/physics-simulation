@@ -17,6 +17,9 @@
 # Debugger Files
 *.pdb
 
+# OpenCode deepwork state
+.slim/deepwork/
+
 # Compiled Dynamic libraries
 *.so
 *.dylib

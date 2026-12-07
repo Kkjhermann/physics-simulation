@@ -1,0 +1,29 @@
+<RCC>
+  <qresource prefix="/qt/qml/PhysicsSimulationEngine/">
+    <file alias="Main.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Main.qml</file>
+    <file alias="UI/TopMenu.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/TopMenu.qml</file>
+    <file alias="UI/MechanicsMainView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/MechanicsMainView.qml</file>
+    <file alias="UI/WaveMainView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/WaveMainView.qml</file>
+    <file alias="UI/ThermoMainView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/ThermoMainView.qml</file>
+    <file alias="UI/Thermo/Thermo3DView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Thermo/Thermo3DView.qml</file>
+    <file alias="UI/KinematicMainView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/KinematicMainView.qml</file>
+    <file alias="UI/Mecanic/PendulumTestView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Mecanic/PendulumTestView.qml</file>
+    <file alias="UI/Mecanic/Pendulum3DView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Mecanic/Pendulum3DView.qml</file>
+    <file alias="UI/Mecanic/SpringTestView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Mecanic/SpringTestView.qml</file>
+    <file alias="UI/Mecanic/Spring3DView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Mecanic/Spring3DView.qml</file>
+    <file alias="UI/Kinematic/FreeFallView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Kinematic/FreeFallView.qml</file>
+    <file alias="UI/Kinematic/FreeFall3DView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Kinematic/FreeFall3DView.qml</file>
+    <file alias="UI/Wave/Wave1DView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Wave/Wave1DView.qml</file>
+    <file alias="UI/Wave/Surface2DView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Wave/Surface2DView.qml</file>
+    <file alias="UI/Wave/Surface3DView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Wave/Surface3DView.qml</file>
+    <file alias="UI/Wave/InterferenceView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Wave/InterferenceView.qml</file>
+    <file alias="UI/Wave/Interference3DView.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Wave/Interference3DView.qml</file>
+    <file alias="UI/Object/VectorArrow.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Object/VectorArrow.qml</file>
+    <file alias="UI/Object/PhysicsObject.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Object/PhysicsObject.qml</file>
+    <file alias="UI/Object/InclinedPlane.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Object/InclinedPlane.qml</file>
+    <file alias="UI/Object/Spring.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Object/Spring.qml</file>
+    <file alias="UI/Object/Rope.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Object/Rope.qml</file>
+    <file alias="UI/Object/Pulley.qml">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/UI/Object/Pulley.qml</file>
+  </qresource>
+</RCC>
+

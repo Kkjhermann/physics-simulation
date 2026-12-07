@@ -1,0 +1,238 @@
+{
+    "classes": [
+        {
+            "className": "SimulationMecanic",
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "name": "length",
+                    "notify": "lengthChanged",
+                    "read": "length",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setLength"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "name": "angle",
+                    "notify": "angleChanged",
+                    "read": "angle",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setAngle"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "name": "mass",
+                    "notify": "massChanged",
+                    "read": "mass",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setMass"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "name": "gravity",
+                    "notify": "gravityChanged",
+                    "read": "gravity",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setGravity"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "name": "damping",
+                    "notify": "dampingChanged",
+                    "read": "damping",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setDamping"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "name": "angularVelocity",
+                    "notify": "angularVelocityChanged",
+                    "read": "angularVelocity",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setAngularVelocity"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "name": "running",
+                    "notify": "runningChanged",
+                    "read": "running",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "name": "weight",
+                    "notify": "forcesChanged",
+                    "read": "weight",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "name": "tension",
+                    "notify": "forcesChanged",
+                    "read": "tension",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "name": "tangentialForce",
+                    "notify": "forcesChanged",
+                    "read": "tangentialForce",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "name": "dampingForce",
+                    "notify": "forcesChanged",
+                    "read": "dampingForce",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "SimulationMecanic",
+            "signals": [
+                {
+                    "access": "public",
+                    "name": "lengthChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "angleChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "massChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "gravityChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "dampingChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "angularVelocityChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "runningChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "forcesChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "name": "updatePendulumPhysics",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "start",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "stop",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "simulationmecanic.h",
+    "outputRevision": 68
+}

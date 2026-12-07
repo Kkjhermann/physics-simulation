@@ -27,6 +27,7 @@ class Simulation : public QObject
     Q_PROPERTY(double ground READ ground WRITE setGround NOTIFY groundChanged)
 
     Q_PROPERTY(double airFriction READ airFriction WRITE setAirFriction NOTIFY airFrictionChanged)
+    Q_PROPERTY(bool running READ running NOTIFY runningChanged)
 
 public:
     explicit Simulation(QObject *parent = nullptr);
@@ -47,6 +48,7 @@ public:
     double ground() const;
 
     double airFriction() const;
+    bool running() const;
 
 public slots:
     void setGravity(double g);
@@ -80,6 +82,7 @@ signals:
     void right_wallChanged();
     void groundChanged();
     void airFrictionChanged();
+    void runningChanged();
 
 private:
     double m_gravity = 10.0;

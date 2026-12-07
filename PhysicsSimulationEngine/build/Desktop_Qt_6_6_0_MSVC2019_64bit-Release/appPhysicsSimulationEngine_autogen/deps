@@ -1,9 +1,17 @@
 appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/CMakeLists.txt \
+	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/interferencesimulation.cpp \
+	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/interferencesimulation.h \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/simulation.cpp \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/simulation.h \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/simulationmecanic.cpp \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/simulationmecanic.h \
+	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/springsimulation.cpp \
+	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/springsimulation.h \
+	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/thermodynamicsimulation.cpp \
+	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/thermodynamicsimulation.h \
+	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/wavesimulation.cpp \
+	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/Simulation/wavesimulation.h \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/.qtc/package-manager/auto-setup.cmake \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/.qtc/package-manager/maintenance_tool_provider.cmake \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/.rcc/qmlcache/appPhysicsSimulationEngine_qmlcache_loader.cpp \
@@ -11,11 +19,17 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/3.30.5/CMakeSystem.cmake \
 	C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/main.cpp \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/QList \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/QObject \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/QPoint \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/QTimer \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/QVariant \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/QVariantList \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/QVector \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/q20functional.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/q20memory.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/q20type_traits.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/q23utility.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qalgorithms.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qanystringview.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qarraydata.h \
@@ -40,8 +54,10 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qcontainerfwd.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qcontainerinfo.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qcontainertools_impl.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qcontiguouscache.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qdarwinhelpers.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qdatastream.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qdebug.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qexceptionhandling.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qflags.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qfloat16.h \
@@ -51,6 +67,7 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qgenericatomic.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qglobal.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qglobalstatic.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qhash.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qhashfunctions.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qiodevicebase.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qiterable.h \
@@ -59,6 +76,7 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qlist.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qlogging.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qmalloc.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qmap.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qmath.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qmetacontainer.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qmetatype.h \
@@ -71,13 +89,20 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qobjectdefs_impl.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qoverload.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qpair.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qpoint.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qprocessordetection.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qrefcount.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qscopedpointer.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qscopeguard.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qset.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qshareddata.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qshareddata_impl.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qsharedpointer.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qsharedpointer_impl.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qstring.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qstringalgorithms.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qstringbuilder.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qstringconverter_base.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qstringfwd.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qstringlist.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qstringliteral.h \
@@ -95,6 +120,7 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtcoreexports.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtdeprecationmarkers.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtenvironmentvariables.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtextstream.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtimer.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtmetamacros.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtnoop.h \
@@ -107,6 +133,10 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtypeinfo.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qtypes.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qutf8stringview.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qvariant.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qvariantlist.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qvarlengtharray.h \
+	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qvector.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qversiontagging.h \
 	C:/Qt/6.6.0/msvc2019_64/include/QtCore/qxptype_traits.h \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6/FindWrapAtomic.cmake \
@@ -131,6 +161,15 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6/QtPublicTestHelpers.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6/QtPublicToolHelpers.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentAdditionalTargetInfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentConfig.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentConfigVersion.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentConfigVersionImpl.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentDependencies.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentTargets-debug.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentTargets-relwithdebinfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentVersionlessTargets.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake \
@@ -877,6 +916,62 @@ appPhysicsSimulationEngine_autogen/timestamp: \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickTargets-relwithdebinfo.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickTargets.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickVersionlessTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DAdditionalTargetInfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DConfig.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DConfigVersion.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DConfigVersionImpl.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DDependencies.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DMacros.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DTargets-debug.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DTargets-relwithdebinfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3D/Qt6Quick3DVersionlessTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderAdditionalTargetInfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderConfig.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderConfigVersion.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderConfigVersionImpl.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderDependencies.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderTargets-debug.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderTargets-relwithdebinfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DRuntimeRender/Qt6Quick3DRuntimeRenderVersionlessTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsAdditionalTargetInfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsConfig.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsConfigVersion.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsConfigVersionImpl.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsDependencies.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsTargets-debug.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsTargets-relwithdebinfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DTools/Qt6Quick3DToolsVersionlessTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsAdditionalTargetInfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsConfig.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsConfigVersion.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsConfigVersionImpl.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsDependencies.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsTargets-debug.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsTargets-relwithdebinfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick3DUtils/Qt6Quick3DUtilsVersionlessTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsAdditionalTargetInfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsConfig.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsConfigVersion.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsConfigVersionImpl.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsDependencies.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsTargets-debug.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsTargets-relwithdebinfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderTools/Qt6ShaderToolsVersionlessTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsMacros.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsAdditionalTargetInfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsConfig.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsConfigVersion.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsConfigVersionImpl.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsDependencies.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsTargets-debug.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsTargets-relwithdebinfo.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsTargets.cmake \
+	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsVersionlessTargets.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateAdditionalTargetInfo.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateConfig.cmake \
 	C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateConfigVersion.cmake \

@@ -19,84 +19,161 @@ namespace _qt_qml_PhysicsSimulationEngine_UI_TopMenu_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_MechanicsView_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_MechanicsMainView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_WaveView_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_WaveMainView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_ThermoView_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_ThermoMainView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_Cinematic_view_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_Thermo_Thermo3DView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_VectorArrow_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_KinematicMainView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_PhysicsObject_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_Mecanic_PendulumTestView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_InclinedPlane_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_Mecanic_Pendulum3DView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_Spring_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_Mecanic_SpringTestView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_Rope_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_Mecanic_Spring3DView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_Pulley_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_Kinematic_FreeFallView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_PendulumTestView_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_Kinematic_FreeFall3DView_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_PhysicsSimulationEngine_UI_SpringTestView_qml { 
+namespace _qt_qml_PhysicsSimulationEngine_UI_Wave_Wave1DView_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Wave_Wave1D3DView_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Wave_Surface2DView_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Wave_Surface3DView_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Wave_InterferenceView_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Wave_Interference3DView_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Object_VectorArrow_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Object_PhysicsObject_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Object_InclinedPlane_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Object_Spring_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Object_Rope_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_PhysicsSimulationEngine_UI_Object_Pulley_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
@@ -119,18 +196,29 @@ Q_GLOBAL_STATIC(Registry, unitRegistry)
 Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/Main.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_Main_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/TopMenu.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_TopMenu_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/MechanicsView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_MechanicsView_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/WaveView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_WaveView_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/ThermoView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_ThermoView_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Cinematic_view.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Cinematic_view_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/VectorArrow.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_VectorArrow_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/PhysicsObject.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_PhysicsObject_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/InclinedPlane.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_InclinedPlane_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Spring.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Spring_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Rope.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Rope_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Pulley.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Pulley_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/PendulumTestView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_PendulumTestView_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/SpringTestView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_SpringTestView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/MechanicsMainView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_MechanicsMainView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/WaveMainView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_WaveMainView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/ThermoMainView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_ThermoMainView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Thermo/Thermo3DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Thermo_Thermo3DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/KinematicMainView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_KinematicMainView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Mecanic/PendulumTestView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Mecanic_PendulumTestView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Mecanic/Pendulum3DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Mecanic_Pendulum3DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Mecanic/SpringTestView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Mecanic_SpringTestView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Mecanic/Spring3DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Mecanic_Spring3DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Kinematic/FreeFallView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Kinematic_FreeFallView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Kinematic/FreeFall3DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Kinematic_FreeFall3DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Wave/Wave1DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Wave_Wave1DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Wave/Wave1D3DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Wave_Wave1D3DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Wave/Surface2DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Wave_Surface2DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Wave/Surface3DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Wave_Surface3DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Wave/InterferenceView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Wave_InterferenceView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Wave/Interference3DView.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Wave_Interference3DView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Object/VectorArrow.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Object_VectorArrow_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Object/PhysicsObject.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Object_PhysicsObject_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Object/InclinedPlane.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Object_InclinedPlane_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Object/Spring.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Object_Spring_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Object/Rope.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Object_Rope_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/PhysicsSimulationEngine/UI/Object/Pulley.qml"), &QmlCacheGeneratedCode::_qt_qml_PhysicsSimulationEngine_UI_Object_Pulley_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

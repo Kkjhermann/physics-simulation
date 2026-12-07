@@ -41,20 +41,20 @@ Window {
 
     Component {
         id: mechanics
-        MechanicsView { }
+        MechanicsMainView { }
     }
 
     Component {
         id: waves
-        WaveView { }
+        WaveMainView { }
     }
 
     Component {
         id: thermo
-        ThermoView { }
+        ThermoMainView { }
     }
     Component {
         id: kinematics
-        Cinematic_view { }
+        KinematicMainView { }
     }
 }

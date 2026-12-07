@@ -1,0 +1,29 @@
+module PhysicsSimulationEngine
+typeinfo appPhysicsSimulationEngine.qmltypes
+prefer :/qt/qml/PhysicsSimulationEngine/
+Main 1.0 Main.qml
+TopMenu 1.0 UI/TopMenu.qml
+MechanicsMainView 1.0 UI/MechanicsMainView.qml
+WaveMainView 1.0 UI/WaveMainView.qml
+ThermoMainView 1.0 UI/ThermoMainView.qml
+Thermo3DView 1.0 UI/Thermo/Thermo3DView.qml
+KinematicMainView 1.0 UI/KinematicMainView.qml
+PendulumTestView 1.0 UI/Mecanic/PendulumTestView.qml
+Pendulum3DView 1.0 UI/Mecanic/Pendulum3DView.qml
+SpringTestView 1.0 UI/Mecanic/SpringTestView.qml
+Spring3DView 1.0 UI/Mecanic/Spring3DView.qml
+FreeFallView 1.0 UI/Kinematic/FreeFallView.qml
+FreeFall3DView 1.0 UI/Kinematic/FreeFall3DView.qml
+Wave1DView 1.0 UI/Wave/Wave1DView.qml
+Wave1D3DView 1.0 UI/Wave/Wave1D3DView.qml
+Surface2DView 1.0 UI/Wave/Surface2DView.qml
+Surface3DView 1.0 UI/Wave/Surface3DView.qml
+InterferenceView 1.0 UI/Wave/InterferenceView.qml
+Interference3DView 1.0 UI/Wave/Interference3DView.qml
+VectorArrow 1.0 UI/Object/VectorArrow.qml
+PhysicsObject 1.0 UI/Object/PhysicsObject.qml
+InclinedPlane 1.0 UI/Object/InclinedPlane.qml
+Spring 1.0 UI/Object/Spring.qml
+Rope 1.0 UI/Object/Rope.qml
+Pulley 1.0 UI/Object/Pulley.qml
+

@@ -26,6 +26,7 @@ double Simulation::right_wall() const { return m_right_wall; }
 double Simulation::left_wall() const { return m_left_wall; }
 double Simulation::ground() const { return m_ground; }
 double Simulation::airFriction() const{return m_airFriction;}
+bool Simulation::running() const { return m_running; }
 
 void Simulation::setAirFriction(double value)
 {
@@ -89,6 +90,10 @@ void Simulation::setInitialAngle(double a)
 
 void Simulation::setMass(double m)
 {
+    constexpr double MinimumMass = 1.0e-6;
+    if (!std::isfinite(m) || m <= MinimumMass)
+        m = MinimumMass;
+
     if (m_mass == m) return;
     m_mass = m;
     emit massChanged();
@@ -135,6 +140,7 @@ void Simulation::start()
 
     m_running = true;
     m_timer.start(16); // ~60 FPS
+    emit runningChanged();
 }
 
 void Simulation::stop()
@@ -146,6 +152,7 @@ void Simulation::stop()
 
     m_timer.stop();
     m_running = false;
+    emit runningChanged();
 
     // m_vx = 0.0;
     // m_vy = 0.0;
@@ -208,8 +215,11 @@ void Simulation::updatePhysics()
         // friction on ground
         m_vx *= 0.98;
 
-        if (std::abs(m_vy) < 0.2)
+        if (std::abs(m_vy) < 0.2){
             m_vy = 0.0;
+            //stop();
+        }
+
     }
 
     /*

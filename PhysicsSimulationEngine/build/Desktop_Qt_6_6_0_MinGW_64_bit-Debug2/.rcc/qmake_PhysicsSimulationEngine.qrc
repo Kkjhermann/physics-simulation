@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/PhysicsSimulationEngine">
+    <file alias="qmldir">C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MinGW_64_bit-Debug2/PhysicsSimulationEngine/qmldir</file>
+  </qresource>
+</RCC>
+

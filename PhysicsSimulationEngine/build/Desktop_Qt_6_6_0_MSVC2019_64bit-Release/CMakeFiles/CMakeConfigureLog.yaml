@@ -63,8 +63,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-1h2yf9"
-      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-1h2yf9"
+      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-wfsdmh"
+      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-wfsdmh"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -74,11 +74,11 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-1h2yf9'
+        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-wfsdmh'
         
-        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_a310d
-        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP   /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_a310d.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_a310d.dir\\ /FS -c C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_a310d.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_a310d.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_a310d.exe /implib:cmTC_a310d.lib /pdb:cmTC_a310d.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_c4270
+        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP   /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_c4270.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_c4270.dir\\ /FS -c C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_c4270.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_c4270.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_c4270.exe /implib:cmTC_c4270.lib /pdb:cmTC_c4270.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
         
       exitCode: 0
   -
@@ -126,10 +126,10 @@ events:
       - "C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:17 (find_dependency)"
       - "C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
       - "build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/.qtc/package-manager/maintenance_tool_provider.cmake:297 (find_package)"
-      - "CMakeLists.txt:7 (find_package)"
+      - "CMakeLists.txt:8 (find_package)"
     directories:
-      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-y4wfsg"
-      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-y4wfsg"
+      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-tyko6k"
+      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-tyko6k"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -139,13 +139,13 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-y4wfsg'
+        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-tyko6k'
         
-        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_579cc
-        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP -DCMAKE_HAVE_LIBC_PTHREAD  /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_579cc.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_579cc.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-y4wfsg\\src.cxx
-        \x1b[31mFAILED: \x1b[0mCMakeFiles/cmTC_579cc.dir/src.cxx.obj 
-        C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP -DCMAKE_HAVE_LIBC_PTHREAD  /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_579cc.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_579cc.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-y4wfsg\\src.cxx
-        C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-y4wfsg\\src.cxx(1): fatal error C1083: Cannot open include file: 'pthread.h': No such file or directory
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_823a8
+        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP -DCMAKE_HAVE_LIBC_PTHREAD  /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /showIncludes /FoCMakeFiles\\cmTC_823a8.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_823a8.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-tyko6k\\src.cxx
+        \x1b[31mFAILED: \x1b[0mCMakeFiles/cmTC_823a8.dir/src.cxx.obj 
+        C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP -DCMAKE_HAVE_LIBC_PTHREAD  /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /showIncludes /FoCMakeFiles\\cmTC_823a8.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_823a8.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-tyko6k\\src.cxx
+        C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-tyko6k\\src.cxx(1): fatal error C1083: Cannot open include file: 'pthread.h': No such file or directory
         ninja: build stopped: subcommand failed.
         
       exitCode: 1
@@ -165,10 +165,10 @@ events:
       - "C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:17 (find_dependency)"
       - "C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
       - "build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/.qtc/package-manager/maintenance_tool_provider.cmake:297 (find_package)"
-      - "CMakeLists.txt:7 (find_package)"
+      - "CMakeLists.txt:8 (find_package)"
     directories:
-      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-idta8y"
-      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-idta8y"
+      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-14y197"
+      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-14y197"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -178,14 +178,14 @@ events:
       variable: "CMAKE_HAVE_PTHREADS_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-idta8y'
+        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-14y197'
         
-        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_65f53
-        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP   /DWIN32 /D_WINDOWS /GR /EHsc -DCHECK_FUNCTION_EXISTS=pthread_create /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_65f53.dir\\CheckFunctionExists.cxx.obj /FdCMakeFiles\\cmTC_65f53.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-idta8y\\CheckFunctionExists.cxx
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_65f53.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_65f53.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_65f53.exe /implib:cmTC_65f53.lib /pdb:cmTC_65f53.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
-        \x1b[31mFAILED: \x1b[0mcmTC_65f53.exe 
-        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_65f53.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_65f53.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_65f53.exe /implib:cmTC_65f53.lib /pdb:cmTC_65f53.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
-        LINK Pass 1: command "C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_65f53.dir\\CheckFunctionExists.cxx.obj /out:cmTC_65f53.exe /implib:cmTC_65f53.lib /pdb:cmTC_65f53.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_65f53.dir/intermediate.manifest CMakeFiles\\cmTC_65f53.dir/manifest.res" failed (exit code 1104) with the following output:
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_9e1c4
+        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP   /DWIN32 /D_WINDOWS /GR /EHsc -DCHECK_FUNCTION_EXISTS=pthread_create /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /showIncludes /FoCMakeFiles\\cmTC_9e1c4.dir\\CheckFunctionExists.cxx.obj /FdCMakeFiles\\cmTC_9e1c4.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-14y197\\CheckFunctionExists.cxx
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_9e1c4.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_9e1c4.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_9e1c4.exe /implib:cmTC_9e1c4.lib /pdb:cmTC_9e1c4.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        \x1b[31mFAILED: \x1b[0mcmTC_9e1c4.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_9e1c4.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_9e1c4.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_9e1c4.exe /implib:cmTC_9e1c4.lib /pdb:cmTC_9e1c4.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        LINK Pass 1: command "C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_9e1c4.dir\\CheckFunctionExists.cxx.obj /out:cmTC_9e1c4.exe /implib:cmTC_9e1c4.lib /pdb:cmTC_9e1c4.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_9e1c4.dir/intermediate.manifest CMakeFiles\\cmTC_9e1c4.dir/manifest.res" failed (exit code 1104) with the following output:
         LINK : fatal error LNK1104: cannot open file 'pthreads.lib'
         ninja: build stopped: subcommand failed.
         
@@ -206,10 +206,10 @@ events:
       - "C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:17 (find_dependency)"
       - "C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
       - "build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/.qtc/package-manager/maintenance_tool_provider.cmake:297 (find_package)"
-      - "CMakeLists.txt:7 (find_package)"
+      - "CMakeLists.txt:8 (find_package)"
     directories:
-      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-mhagnp"
-      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-mhagnp"
+      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-ug98pc"
+      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-ug98pc"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -219,14 +219,14 @@ events:
       variable: "CMAKE_HAVE_PTHREAD_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-mhagnp'
+        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-ug98pc'
         
-        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_4c634
-        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP   /DWIN32 /D_WINDOWS /GR /EHsc -DCHECK_FUNCTION_EXISTS=pthread_create /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_4c634.dir\\CheckFunctionExists.cxx.obj /FdCMakeFiles\\cmTC_4c634.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-mhagnp\\CheckFunctionExists.cxx
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_4c634.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4c634.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_4c634.exe /implib:cmTC_4c634.lib /pdb:cmTC_4c634.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
-        \x1b[31mFAILED: \x1b[0mcmTC_4c634.exe 
-        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_4c634.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4c634.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_4c634.exe /implib:cmTC_4c634.lib /pdb:cmTC_4c634.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
-        LINK Pass 1: command "C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4c634.dir\\CheckFunctionExists.cxx.obj /out:cmTC_4c634.exe /implib:cmTC_4c634.lib /pdb:cmTC_4c634.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_4c634.dir/intermediate.manifest CMakeFiles\\cmTC_4c634.dir/manifest.res" failed (exit code 1104) with the following output:
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_4e155
+        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP   /DWIN32 /D_WINDOWS /GR /EHsc -DCHECK_FUNCTION_EXISTS=pthread_create /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /showIncludes /FoCMakeFiles\\cmTC_4e155.dir\\CheckFunctionExists.cxx.obj /FdCMakeFiles\\cmTC_4e155.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-ug98pc\\CheckFunctionExists.cxx
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_4e155.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4e155.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_4e155.exe /implib:cmTC_4e155.lib /pdb:cmTC_4e155.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        \x1b[31mFAILED: \x1b[0mcmTC_4e155.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_4e155.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4e155.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_4e155.exe /implib:cmTC_4e155.lib /pdb:cmTC_4e155.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        LINK Pass 1: command "C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4e155.dir\\CheckFunctionExists.cxx.obj /out:cmTC_4e155.exe /implib:cmTC_4e155.lib /pdb:cmTC_4e155.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_4e155.dir/intermediate.manifest CMakeFiles\\cmTC_4e155.dir/manifest.res" failed (exit code 1104) with the following output:
         LINK : fatal error LNK1104: cannot open file 'pthread.lib'
         ninja: build stopped: subcommand failed.
         
@@ -248,12 +248,12 @@ events:
       - "C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:39 (_qt_internal_find_qt_dependencies)"
       - "C:/Qt/6.6.0/msvc2019_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
       - "build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/.qtc/package-manager/maintenance_tool_provider.cmake:297 (find_package)"
-      - "CMakeLists.txt:7 (find_package)"
+      - "CMakeLists.txt:8 (find_package)"
     checks:
       - "Performing Test HAVE_STDATOMIC"
     directories:
-      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-cb5u0b"
-      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-cb5u0b"
+      source: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-ynesl7"
+      binary: "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-ynesl7"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -263,11 +263,11 @@ events:
       variable: "HAVE_STDATOMIC"
       cached: true
       stdout: |
-        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-cb5u0b'
+        Change Dir: 'C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MSVC2019_64bit-Release/CMakeFiles/CMakeScratch/TryCompile-ynesl7'
         
-        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_61f9a
-        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP -DHAVE_STDATOMIC  /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_61f9a.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_61f9a.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-cb5u0b\\src.cxx
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_61f9a.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_61f9a.dir\\src.cxx.obj  /out:cmTC_61f9a.exe /implib:cmTC_61f9a.lib /pdb:cmTC_61f9a.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/2019/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_becf8
+        [1/2] C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\HostX64\\x64\\cl.exe  /nologo /TP -DHAVE_STDATOMIC  /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /showIncludes /FoCMakeFiles\\cmTC_becf8.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_becf8.dir\\ /FS -c C:\\DEV_perso\\physics-simulation\\PhysicsSimulationEngine\\build\\Desktop_Qt_6_6_0_MSVC2019_64bit-Release\\CMakeFiles\\CMakeScratch\\TryCompile-ynesl7\\src.cxx
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_becf8.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100190~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~2\\MICROS~2\\2019\\BUILDT~1\\VC\\Tools\\MSVC\\1429~1.301\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_becf8.dir\\src.cxx.obj  /out:cmTC_becf8.exe /implib:cmTC_becf8.lib /pdb:cmTC_becf8.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
         
       exitCode: 0
 ...

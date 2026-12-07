@@ -1,0 +1,169 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f7e4386c8d38dfad5b97.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "PhysicsSimulationEngine",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-a8f0318d54363c99a0bf.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-afb8dd43008c83671269.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-79b725b467f7370fd75b.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-5b28163e92884b108f4c.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine-Debug-21fb69b8615e616f692d.json",
+					"name" : "appPhysicsSimulationEngine",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine_autogen-Debug-f652de8c6ba29d4ca096.json",
+					"name" : "appPhysicsSimulationEngine_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine_autogen_timestamp_deps-Debug-78eac6a677087da36a7e.json",
+					"name" : "appPhysicsSimulationEngine_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine_qmlimportscan-Debug-a710c531430517aaa5fa.json",
+					"name" : "appPhysicsSimulationEngine_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine_qmllint-Debug-5d6be24709c201d3acee.json",
+					"name" : "appPhysicsSimulationEngine_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine_qmllint_json-Debug-99c63c157403e4d62d5e.json",
+					"name" : "appPhysicsSimulationEngine_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine_qmllint_module-Debug-ac1d01e0d82c92350b47.json",
+					"name" : "appPhysicsSimulationEngine_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine_qmltyperegistration-Debug-c029698191783cadf2ba.json",
+					"name" : "appPhysicsSimulationEngine_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPhysicsSimulationEngine_tooling::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPhysicsSimulationEngine_tooling-Debug-2397df58ebbe82a91012.json",
+					"name" : "appPhysicsSimulationEngine_tooling",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine/build/Desktop_Qt_6_6_0_MinGW_64_bit-Debug2",
+		"source" : "C:/DEV_perso/physics-simulation/PhysicsSimulationEngine"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

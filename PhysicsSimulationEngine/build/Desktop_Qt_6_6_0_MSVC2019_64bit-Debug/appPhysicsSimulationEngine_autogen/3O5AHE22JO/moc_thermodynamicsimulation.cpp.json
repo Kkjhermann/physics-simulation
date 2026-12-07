@@ -1,0 +1,354 @@
+{
+    "classes": [
+        {
+            "className": "ThermodynamicSimulation",
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "name": "temperature",
+                    "notify": "temperatureChanged",
+                    "read": "temperature",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setTemperature"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "name": "pressure",
+                    "notify": "pressureChanged",
+                    "read": "pressure",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "name": "volume",
+                    "notify": "volumeChanged",
+                    "read": "volume",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setVolume"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "name": "amount",
+                    "notify": "amountChanged",
+                    "read": "amount",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setAmount"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "name": "heatInput",
+                    "notify": "heatInputChanged",
+                    "read": "heatInput",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setHeatInput"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "name": "volumeRate",
+                    "notify": "volumeRateChanged",
+                    "read": "volumeRate",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setVolumeRate"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "name": "ambientTemperature",
+                    "notify": "ambientTemperatureChanged",
+                    "read": "ambientTemperature",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setAmbientTemperature"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "name": "heatTransferCoefficient",
+                    "notify": "heatTransferCoefficientChanged",
+                    "read": "heatTransferCoefficient",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setHeatTransferCoefficient"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "name": "internalEnergy",
+                    "notify": "internalEnergyChanged",
+                    "read": "internalEnergy",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "name": "heatTransferred",
+                    "notify": "heatTransferredChanged",
+                    "read": "heatTransferred",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "name": "work",
+                    "notify": "workChanged",
+                    "read": "work",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 11,
+                    "name": "time",
+                    "notify": "timeChanged",
+                    "read": "time",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 12,
+                    "name": "running",
+                    "notify": "runningChanged",
+                    "read": "running",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 13,
+                    "name": "pressureHistory",
+                    "notify": "pressureHistoryChanged",
+                    "read": "pressureHistory",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 14,
+                    "name": "volumeHistory",
+                    "notify": "volumeHistoryChanged",
+                    "read": "volumeHistory",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 15,
+                    "name": "tempHistory",
+                    "notify": "tempHistoryChanged",
+                    "read": "tempHistory",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "ThermodynamicSimulation",
+            "signals": [
+                {
+                    "access": "public",
+                    "name": "temperatureChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "pressureChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "volumeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "amountChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "heatInputChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "volumeRateChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "ambientTemperatureChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "heatTransferCoefficientChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "internalEnergyChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "heatTransferredChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "workChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "timeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "runningChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "pressureHistoryChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "volumeHistoryChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "tempHistoryChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "name": "start",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "stop",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "reset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "name": "step",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "thermodynamicsimulation.h",
+    "outputRevision": 68
+}

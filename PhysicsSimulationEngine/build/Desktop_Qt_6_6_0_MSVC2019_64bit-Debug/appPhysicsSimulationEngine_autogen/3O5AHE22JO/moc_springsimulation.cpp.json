@@ -1,0 +1,265 @@
+{
+    "classes": [
+        {
+            "className": "SpringSimulation",
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "name": "mass",
+                    "notify": "massChanged",
+                    "read": "mass",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setMass"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "name": "stiffness",
+                    "notify": "stiffnessChanged",
+                    "read": "stiffness",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setStiffness"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "name": "damping",
+                    "notify": "dampingChanged",
+                    "read": "damping",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setDamping"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "name": "gravity",
+                    "notify": "gravityChanged",
+                    "read": "gravity",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setGravity"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "name": "restLength",
+                    "notify": "restLengthChanged",
+                    "read": "restLength",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setRestLength"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "name": "position",
+                    "notify": "positionChanged",
+                    "read": "position",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setPosition"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "name": "velocity",
+                    "notify": "velocityChanged",
+                    "read": "velocity",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "name": "springForce",
+                    "notify": "forcesChanged",
+                    "read": "springForce",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "name": "weightForce",
+                    "notify": "forcesChanged",
+                    "read": "weightForce",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "name": "dampingForce",
+                    "notify": "forcesChanged",
+                    "read": "dampingForce",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "name": "running",
+                    "notify": "runningChanged",
+                    "read": "running",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "SpringSimulation",
+            "signals": [
+                {
+                    "access": "public",
+                    "name": "massChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "stiffnessChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "dampingChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "gravityChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "restLengthChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "positionChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "velocityChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "forcesChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "runningChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "name": "start",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "stop",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "reset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "force",
+                            "type": "double"
+                        }
+                    ],
+                    "name": "impulse",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "isCloned": true,
+                    "name": "impulse",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "name": "updateSimulation",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "springsimulation.h",
+    "outputRevision": 68
+}
