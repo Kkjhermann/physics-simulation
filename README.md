@@ -30,7 +30,7 @@ Interactive Qt-based physics simulation software.
 
 \- Advanced visualization
 
-petit test rapide
+petit test rapide b
 
 git add .
 
